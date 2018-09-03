@@ -2,4 +2,4 @@
 ## Esta es la Wiki de avengers
 
 [InstalaciónBD](InstalaciónBD)
-[Solucion a bug](Solucion a bug)
+[Solucion a Bug](Solucion a Bug)
